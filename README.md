@@ -17,11 +17,11 @@ I'm a B.Sc. Computer Science graduate based in Israel, interested in backend dev
 
 | Project | Overview |
 | --- | --- |
-| Athar | Flutter Android application featuring Quran reading, reminders and prayer times. |
+| [Athar](https://github.com/mostafa11sbetan/Athar-App-Portfolio) | Flutter Android application featuring Quran reading, reminders and prayer times. |
 | [FixTriage](https://github.com/mostafa11sbetan/FixTriage) | Collaborative full-stack graduation project connecting users with nearby service providers, using React, NestJS and PostgreSQL. |
 | [Clustering Algorithm Comparison](https://github.com/mostafa11sbetan/ex3) | Collaborative coursework comparing K-Means, Agglomerative Clustering and DBSCAN with MLflow. |
 
-Athar is not yet published on this GitHub profile.
+Athar is presented as a product showcase; its source code is not public.
 
 ## Education
 
