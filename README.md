@@ -6,9 +6,10 @@ I'm a B.Sc. Computer Science graduate based in Israel, interested in backend dev
 
 ## Technical skills
 
-- **Languages:** Python, Java, C++, Dart, SQL
-- **Backend & data:** REST API integration, SQL
+- **Languages:** Python, Java, C++, Dart, SQL, JavaScript, TypeScript
+- **Backend & data:** REST APIs, NestJS, PostgreSQL, Prisma ORM
 - **AI & machine learning:** PyTorch, scikit-learn, MLflow
+- **Frontend:** React, Vite
 - **Mobile:** Flutter, Android Studio
 - **Tools:** Git, Linux, Jira
 
@@ -17,10 +18,10 @@ I'm a B.Sc. Computer Science graduate based in Israel, interested in backend dev
 | Project | Overview |
 | --- | --- |
 | Athar | Flutter Android application featuring Quran reading, reminders and prayer times. |
-| FixNear | Academic project connecting users with nearby technicians and exploring AI-assisted fault classification. |
+| [FixTriage](https://github.com/mostafa11sbetan/FixTriage) | Collaborative full-stack graduation project connecting users with nearby service providers, using React, NestJS and PostgreSQL. |
 | [Clustering Algorithm Comparison](https://github.com/mostafa11sbetan/ex3) | Collaborative coursework comparing K-Means, Agglomerative Clustering and DBSCAN with MLflow. |
 
-The first two projects are not yet published on this GitHub profile.
+Athar is not yet published on this GitHub profile.
 
 ## Education
 
