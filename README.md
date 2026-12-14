@@ -7,21 +7,20 @@ I'm a B.Sc. Computer Science graduate based in Israel, interested in backend dev
 ## Technical skills
 
 - **Languages:** Python, Java, C++, Dart, SQL
-- **Backend & data:** Flask, REST API integration, MongoDB, ChromaDB
-- **AI & machine learning:** PyTorch, scikit-learn, MLflow, RAG, Ollama
+- **Backend & data:** REST API integration, SQL
+- **AI & machine learning:** PyTorch, scikit-learn, MLflow
 - **Mobile:** Flutter, Android Studio
-- **Tools:** Git, Docker Compose, Linux, Jira
+- **Tools:** Git, Linux, Jira
 
 ## Projects
 
 | Project | Overview |
 | --- | --- |
-| RAG PDF Assistant | Academic document question-answering project using Python, Flask, ChromaDB and Ollama. |
 | Athar | Flutter Android application featuring Quran reading, reminders and prayer times. |
 | FixNear | Academic project connecting users with nearby technicians and exploring AI-assisted fault classification. |
 | [Clustering Algorithm Comparison](https://github.com/mostafa11sbetan/ex3) | Collaborative coursework comparing K-Means, Agglomerative Clustering and DBSCAN with MLflow. |
 
-The first three projects are not yet published on this GitHub profile.
+The first two projects are not yet published on this GitHub profile.
 
 ## Education
 
